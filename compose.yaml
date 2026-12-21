@@ -10,6 +10,7 @@ services:
       - "8123:8123"
     volumes:
       - ./homeassistant/config:/config
+      - ./homeassistant/configuration/configuration.yaml:/config/configuration.yaml:ro
       - /etc/localtime:/etc/localtime:ro
     environment:
       TZ: UTC/GMT
